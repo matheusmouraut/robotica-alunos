@@ -1,0 +1,48 @@
+name: Compila sketches
+
+on:
+  push:
+    paths: ["aulas/**/*.ino", ".github/workflows/compila-sketches.yml"]
+  pull_request:
+    paths: ["aulas/**/*.ino"]
+  workflow_dispatch:
+
+jobs:
+  compilar:
+    name: arduino:avr:uno
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Instalar arduino-cli
+        uses: arduino/setup-arduino-cli@v2
+
+      - name: Instalar core AVR e bibliotecas
+        run: |
+          arduino-cli core update-index
+          arduino-cli core install arduino:avr
+          arduino-cli lib install "Servo" "LiquidCrystal I2C"
+
+      - name: Compilar todos os sketches
+        run: |
+          set -e
+          falhas=0
+          total=0
+          # arduino-cli exige pasta com o mesmo nome do .ino — copiamos cada
+          # sketch para uma pasta temporária antes de compilar.
+          while IFS= read -r sketch; do
+            total=$((total+1))
+            nome=$(basename "$sketch" .ino)
+            tmp=$(mktemp -d)
+            mkdir -p "$tmp/$nome"
+            cp "$sketch" "$tmp/$nome/$nome.ino"
+            echo "▶ $sketch"
+            if ! arduino-cli compile --fqbn arduino:avr:uno "$tmp/$nome" --warnings default; then
+              echo "::error file=$sketch::Falha ao compilar $sketch"
+              falhas=$((falhas+1))
+            fi
+            rm -rf "$tmp"
+          done < <(find aulas -name "*.ino" | sort)
+          echo "---"
+          echo "$total sketches, $falhas falha(s)."
+          exit $falhas
