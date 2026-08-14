@@ -18,6 +18,7 @@ cada aula e é aqui que você entrega o que construiu.
 
 | # | Aula | Conteúdo |
 |---|---|---|
+| 01 | [Introdução](aulas/aula-01-introducao/) | teoria: Arduino, IDE, TinkerCAD, componentes básicos |
 
 ---
 
