@@ -22,6 +22,7 @@ cada aula e é aqui que você entrega o que construiu.
 | 02 | [Circuitos com LED](aulas/aula-02-circuitos-com-led/) | 2 projetos |
 | 03 | [Sensores e atuadores](aulas/aula-03-sensores-e-atuadores/) | 1 projeto |
 | 04 | [Servo motor](aulas/aula-04-servo-motor/) | 4 projetos |
+| 05 | [Sonar](aulas/aula-05-sonar/) | 1 projeto |
 
 ---
 
