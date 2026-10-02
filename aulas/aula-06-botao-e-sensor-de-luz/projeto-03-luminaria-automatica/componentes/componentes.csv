@@ -1,0 +1,6 @@
+Nome,Quantidade,Componente
+"U1",1,"Arduino Uno R3"
+"R1",1,"Fotoresistor (LDR)"
+"R2",1,"10 kΩ Resistor"
+"D1",1,"LED"
+"R3",1,"220 Ω Resistor"

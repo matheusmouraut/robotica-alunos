@@ -1,0 +1,6 @@
+Nome,Quantidade,Componente
+"U1",1,"Arduino Uno R3"
+"S1",1,"Pushbutton"
+"R1",1,"10 kΩ Resistor"
+"D1",1,"LED"
+"R2",1,"220 Ω Resistor"

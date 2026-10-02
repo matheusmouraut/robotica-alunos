@@ -23,6 +23,7 @@ cada aula e é aqui que você entrega o que construiu.
 | 03 | [Sensores e atuadores](aulas/aula-03-sensores-e-atuadores/) | 1 projeto |
 | 04 | [Servo motor](aulas/aula-04-servo-motor/) | 4 projetos |
 | 05 | [Sonar](aulas/aula-05-sonar/) | 1 projeto |
+| 06 | [Botão e sensor de luz](aulas/aula-06-botao-e-sensor-de-luz/) | 3 projetos |
 
 ---
 
