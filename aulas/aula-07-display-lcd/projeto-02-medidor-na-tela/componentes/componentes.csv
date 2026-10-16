@@ -1,0 +1,4 @@
+Nome,Quantidade,Componente
+"U1",1,"Arduino Uno R3"
+"LCD1",1,"Display LCD 16x2 com módulo I2C"
+"POT1",1,"Potenciômetro 10 kΩ"
