@@ -1,0 +1,5 @@
+Nome,Quantidade,Componente
+"U1",1,"Arduino Uno R3"
+"DRV1",1,"Driver ponte H L298N"
+"M1",1,"Motor DC com caixa de redução"
+"BAT1",1,"Suporte para 4 pilhas AA"
