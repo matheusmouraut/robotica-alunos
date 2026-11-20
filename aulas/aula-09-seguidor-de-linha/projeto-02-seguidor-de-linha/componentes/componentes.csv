@@ -1,0 +1,8 @@
+Nome,Quantidade,Componente
+"U1",1,"Arduino Uno R3"
+"IR1",1,"Sensor infravermelho refletivo TCRT5000"
+"IR2",1,"Sensor infravermelho refletivo TCRT5000"
+"DRV1",1,"Driver ponte H L298N"
+"M1",1,"Motor DC com caixa de redução"
+"M2",1,"Motor DC com caixa de redução"
+"BAT1",1,"Suporte para 4 pilhas AA"
