@@ -27,6 +27,7 @@ cada aula e é aqui que você entrega o que construiu.
 | 07 | [Display LCD](aulas/aula-07-display-lcd/) | 3 projetos |
 | 08 | [Motores e ponte H](aulas/aula-08-motores-e-ponte-h/) | 3 projetos |
 | 09 | [Seguidor de linha](aulas/aula-09-seguidor-de-linha/) | 2 projetos |
+| 10 | [Robô autônomo](aulas/aula-10-robo-autonomo/) | 2 projetos |
 
 ---
 
